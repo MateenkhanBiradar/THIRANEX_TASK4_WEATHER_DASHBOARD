@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>🌤 Weather Dashboard</h1>
+            <p>Real-time weather information using REST APIs</p>
+        </header>
+
+        <section class="search-section">
+
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter city name..."
+            >
+
+            <button id="searchBtn">
+                Search
+            </button>
+
+        </section>
+
+        <div id="loading" class="loading hidden">
+            Loading weather data...
+        </div>
+
+        <div id="errorMessage" class="error hidden">
+        </div>
+
+        <main id="weatherContainer" class="hidden">
+
+            <section class="weather-card main-card">
+
+                <h2 id="cityName">City Name</h2>
+
+                <img
+                    id="weatherIcon"
+                    src=""
+                    alt="Weather Icon"
+                >
+
+                <h1 id="temperature">
+                    --°C
+                </h1>
+
+                <p id="description">
+                    Weather Description
+                </p>
+
+            </section>
+
+            <section class="details-grid">
+
+                <article class="detail-card">
+                    <h3>Feels Like</h3>
+                    <p id="feelsLike">--°C</p>
+                </article>
+
+                <article class="detail-card">
+                    <h3>Humidity</h3>
+                    <p id="humidity">--%</p>
+                </article>
+
+                <article class="detail-card">
+                    <h3>Wind Speed</h3>
+                    <p id="windSpeed">-- km/h</p>
+                </article>
+
+                <article class="detail-card">
+                    <h3>Pressure</h3>
+                    <p id="pressure">-- hPa</p>
+                </article>
+
+                <article class="detail-card">
+                    <h3>Visibility</h3>
+                    <p id="visibility">-- km</p>
+                </article>
+
+                <article class="detail-card">
+                    <h3>Country</h3>
+                    <p id="country">--</p>
+                </article>
+
+                <article class="detail-card">
+                    <h3>Sunrise</h3>
+                    <p id="sunrise">--</p>
+                </article>
+
+                <article class="detail-card">
+                    <h3>Sunset</h3>
+                    <p id="sunset">--</p>
+                </article>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+</html>
